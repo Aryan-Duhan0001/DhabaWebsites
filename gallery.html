@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Gallery — Zaika Dhaba & Restaurant</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+    <div class="nav-brand">
+        <span class="brand-icon">🍛</span>
+        <span class="brand-name">Zaika</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+            <a href="services.html">Services <span class="plus-icon" id="serviceToggle">＋</span></a>
+            <ul class="dropdown" id="serviceDropdown">
+                <li><a href="services.html#dine">Dine-In</a></li>
+                <li><a href="services.html#hotel">Hotel Stay</a></li>
+                <li><a href="services.html#catering">Catering</a></li>
+                <li><a href="services.html#delivery">Delivery</a></li>
+                <li><a href="services.html#events">Private Events</a></li>
+            </ul>
+        </li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400')">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Gallery</p>
+        <h1>Our Gallery</h1>
+        <p>A visual feast — food, ambience, and unforgettable moments</p>
+    </div>
+</section>
+
+<!-- FILTER TABS -->
+<section class="section" style="padding-bottom:0">
+    <div class="container">
+        <div class="menu-tabs" id="galleryTabs">
+            <button class="menu-tab active" data-filter="all">All</button>
+            <button class="menu-tab" data-filter="food">Food</button>
+            <button class="menu-tab" data-filter="ambience">Ambience</button>
+            <button class="menu-tab" data-filter="events">Events</button>
+            <button class="menu-tab" data-filter="hotel">Hotel</button>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY GRID -->
+<section class="section" style="padding-top:1.5rem">
+    <div class="container">
+        <div class="gallery-grid" id="galleryGrid">
+
+            <div class="gallery-item reveal" data-cat="food">
+                <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=600" alt="Dal Makhani" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+            <div class="gallery-item reveal" data-cat="food">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600" alt="Butter Chicken" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+            <div class="gallery-item reveal" data-cat="food">
+                <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600" alt="Biryani" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+            <div class="gallery-item reveal" data-cat="food">
+                <img src="https://images.unsplash.com/photo-1606471191009-63994c53433b?w=600" alt="Tandoori Platter" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+            <div class="gallery-item reveal" data-cat="food">
+                <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=600" alt="Lassi" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+            <div class="gallery-item reveal" data-cat="food">
+                <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600" alt="Paratha" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+
+            <div class="gallery-item reveal" data-cat="ambience">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600" alt="Restaurant Interior" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+            <div class="gallery-item reveal" data-cat="ambience">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600" alt="Dining Hall" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+            <div class="gallery-item reveal" data-cat="ambience">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600" alt="Outdoor Seating" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+            <div class="gallery-item reveal" data-cat="ambience">
+                <img src="https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?w=600" alt="Kitchen" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+
+            <div class="gallery-item reveal" data-cat="events">
+                <img src="https://images.unsplash.com/photo-1519167758481-83f29c8a4a6a?w=600" alt="Wedding Event" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+            <div class="gallery-item reveal" data-cat="events">
+                <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600" alt="Birthday Party" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+            <div class="gallery-item reveal" data-cat="events">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600" alt="Corporate Event" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+
+            <div class="gallery-item reveal" data-cat="hotel">
+                <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600" alt="Hotel Room" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+            <div class="gallery-item reveal" data-cat="hotel">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600" alt="Hotel Lobby" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+            <div class="gallery-item reveal" data-cat="hotel">
+                <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=600" alt="Hotel Suite" loading="lazy"/>
+                <div class="g-overlay">🔍</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lbClose">✕</button>
+    <img src="" alt="Gallery Image" id="lbImg"/>
+</div>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="cta-overlay"></div>
+    <div class="cta-content">
+        <h2>Want to See More?</h2>
+        <p>Visit us in person or follow us on social media for daily updates</p>
+        <div class="hero-btns">
+            <a href="contact.html" class="btn btn-primary">Visit Us</a>
+            <a href="#" class="btn btn-outline">📸 Instagram</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <span class="brand-icon">🍛</span>
+            <span class="brand-name">Zaika</span>
+            <p>Authentic Indian flavours served with heart since 1995.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h4>Contact</h4>
+            <p>📍 123, Spice Lane, Old Market, Delhi</p>
+            <p>📞 +91 98765 43210</p>
+            <p>✉️ hello@zaikaindia.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">© 2026 Zaika Dhaba & Restaurant. All rights reserved.</div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+/* Gallery filter */
+document.addEventListener('DOMContentLoaded', () => {
+  const tabs  = document.querySelectorAll('#galleryTabs .menu-tab');
+  const items = document.querySelectorAll('#galleryGrid .gallery-item');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const filter = tab.dataset.filter;
+      items.forEach(item => {
+        if (filter === 'all' || item.dataset.cat === filter) {
+          item.style.display = '';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    });
+  });
+});
+</script>
+</body>
+</html>

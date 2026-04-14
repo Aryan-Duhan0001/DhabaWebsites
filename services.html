@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Services — Zaika Dhaba & Restaurant</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+    <div class="nav-brand">
+        <span class="brand-icon">🍛</span>
+        <span class="brand-name">Zaika</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+            <a href="services.html" class="active">Services <span class="plus-icon" id="serviceToggle">＋</span></a>
+            <ul class="dropdown" id="serviceDropdown">
+                <li><a href="#dine">Dine-In</a></li>
+                <li><a href="#hotel">Hotel Stay</a></li>
+                <li><a href="#catering">Catering</a></li>
+                <li><a href="#delivery">Delivery</a></li>
+                <li><a href="#events">Private Events</a></li>
+            </ul>
+        </li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400')">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Services</p>
+        <h1>Our Services</h1>
+        <p>Everything you need — dining, stay, events & more</p>
+    </div>
+</section>
+
+<!-- INTRO -->
+<section class="section">
+    <div class="container reveal">
+        <p class="section-tag center">What We Offer</p>
+        <h2 class="section-title center">More Than Just Food</h2>
+        <p style="text-align:center; max-width:620px; margin:0 auto; color:var(--brown-lt);">
+            At Zaika, we go beyond great meals. From hotel accommodations to lavish event catering, we are your one-stop destination for every occasion.
+        </p>
+    </div>
+</section>
+
+<!-- SERVICES ACCORDION -->
+<section class="section bg-cream" style="padding-top:1rem">
+    <div class="container">
+        <div class="services-list">
+
+            <!-- DINE IN -->
+            <div class="service-item reveal" id="dine">
+                <div class="service-header">
+                    <div class="service-header-left">
+                        <span class="service-icon">🍽️</span>
+                        <h3>Dine-In Experience</h3>
+                    </div>
+                    <button class="service-toggle" aria-label="Toggle">＋</button>
+                </div>
+                <div class="service-body">
+                    <p>Step into the warm ambience of Zaika and experience the soul of Indian hospitality. Our dining halls are designed to make every meal special — whether it's a quick lunch, a family dinner, or a romantic evening.</p>
+                    <ul>
+                        <li>Air-conditioned & open-air seating options</li>
+                        <li>Live tandoor kitchen — watch your bread being made</li>
+                        <li>Family-friendly with high chairs available</li>
+                        <li>Vegetarian, non-veg & Jain menu options</li>
+                        <li>Special thali meals served daily</li>
+                    </ul>
+                    <div style="margin-top:1rem">
+                        <a href="contact.html" class="btn btn-primary">Reserve a Table</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HOTEL STAY -->
+            <div class="service-item reveal" id="hotel">
+                <div class="service-header">
+                    <div class="service-header-left">
+                        <span class="service-icon">🏨</span>
+                        <h3>Hotel Stay</h3>
+                    </div>
+                    <button class="service-toggle" aria-label="Toggle">＋</button>
+                </div>
+                <div class="service-body">
+                    <p>Our hotel offers clean, comfortable rooms at affordable prices. Whether you are a business traveller or a family on vacation, we have room types to suit every need.</p>
+                    <ul>
+                        <li>Deluxe, Super Deluxe & Suite rooms available</li>
+                        <li>Complimentary breakfast included</li>
+                        <li>Free Wi-Fi throughout the property</li>
+                        <li>24-hour room service</li>
+                        <li>In-house restaurant access with guest discount</li>
+                        <li>Conference room for business groups</li>
+                    </ul>
+                    <div style="margin-top:1rem">
+                        <a href="contact.html" class="btn btn-primary">Book a Room</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CATERING -->
+            <div class="service-item reveal" id="catering">
+                <div class="service-header">
+                    <div class="service-header-left">
+                        <span class="service-icon">🎊</span>
+                        <h3>Catering & Banquet</h3>
+                    </div>
+                    <button class="service-toggle" aria-label="Toggle">＋</button>
+                </div>
+                <div class="service-body">
+                    <p>From intimate birthday parties to grand wedding receptions, our catering team ensures every event is memorable. We handle menus, setup, service staff, and even decor coordination.</p>
+                    <ul>
+                        <li>Weddings, engagements & receptions</li>
+                        <li>Corporate lunches & annual dinners</li>
+                        <li>Birthday & anniversary parties</li>
+                        <li>Custom menu planning with our chef</li>
+                        <li>On-site or off-site catering available</li>
+                        <li>Minimum 20 persons — no upper limit</li>
+                    </ul>
+                    <div style="margin-top:1rem">
+                        <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DELIVERY -->
+            <div class="service-item reveal" id="delivery">
+                <div class="service-header">
+                    <div class="service-header-left">
+                        <span class="service-icon">🛵</span>
+                        <h3>Home Delivery</h3>
+                    </div>
+                    <button class="service-toggle" aria-label="Toggle">＋</button>
+                </div>
+                <div class="service-body">
+                    <p>Can't come to us? We'll come to you! Our delivery service brings freshly cooked Zaika meals straight to your door, piping hot and perfectly packed.</p>
+                    <ul>
+                        <li>Delivery within 10 km radius</li>
+                        <li>Average delivery time: 40–50 minutes</li>
+                        <li>Eco-friendly packaging</li>
+                        <li>Minimum order: ₹199</li>
+                        <li>Available on Zomato, Swiggy & direct call</li>
+                        <li>Bulk / office order discounts available</li>
+                    </ul>
+                    <div style="margin-top:1rem">
+                        <a href="tel:+919876543210" class="btn btn-primary">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRIVATE EVENTS -->
+            <div class="service-item reveal" id="events">
+                <div class="service-header">
+                    <div class="service-header-left">
+                        <span class="service-icon">🎉</span>
+                        <h3>Private Events & Parties</h3>
+                    </div>
+                    <button class="service-toggle" aria-label="Toggle">＋</button>
+                </div>
+                <div class="service-body">
+                    <p>Host your next private event in our dedicated banquet hall. We provide a full turnkey experience so you can enjoy the celebration without any stress.</p>
+                    <ul>
+                        <li>Banquet hall capacity: up to 300 guests</li>
+                        <li>In-house DJ & sound system</li>
+                        <li>Floral & theme decor packages</li>
+                        <li>Dedicated event coordinator</li>
+                        <li>Live cooking stations on request</li>
+                        <li>Valet parking available</li>
+                    </ul>
+                    <div style="margin-top:1rem">
+                        <a href="contact.html" class="btn btn-primary">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DHABA TAKEAWAY -->
+            <div class="service-item reveal">
+                <div class="service-header">
+                    <div class="service-header-left">
+                        <span class="service-icon">🥡</span>
+                        <h3>Dhaba Takeaway</h3>
+                    </div>
+                    <button class="service-toggle" aria-label="Toggle">＋</button>
+                </div>
+                <div class="service-body">
+                    <p>On the go? Pick up your favourite dhaba food from our express takeaway counter. Fresh, fast, and packed to perfection.</p>
+                    <ul>
+                        <li>Ready in under 15 minutes</li>
+                        <li>Paratha rolls, dals, sabzis, rice dishes & lassi</li>
+                        <li>Available from 7 AM to 11 PM daily</li>
+                        <li>Loyalty card — 10th meal free!</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+    <div class="stat-item">
+        <span class="stat-num" data-target="30" data-suffix="+">30+</span>
+        <span class="stat-label">Years of Service</span>
+    </div>
+    <div class="stat-item">
+        <span class="stat-num" data-target="500" data-suffix="+">500+</span>
+        <span class="stat-label">Events Catered</span>
+    </div>
+    <div class="stat-item">
+        <span class="stat-num" data-target="1200" data-suffix="+">1200+</span>
+        <span class="stat-label">Happy Guests Daily</span>
+    </div>
+    <div class="stat-item">
+        <span class="stat-num" data-target="4" data-suffix="">4</span>
+        <span class="stat-label">Locations</span>
+    </div>
+</div>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="cta-overlay"></div>
+    <div class="cta-content">
+        <h2>Ready to Experience Zaika?</h2>
+        <p>Call us or fill the form — our team is always ready to help</p>
+        <div class="hero-btns">
+            <a href="contact.html" class="btn btn-primary">Contact Us</a>
+            <a href="tel:+919876543210" class="btn btn-outline">📞 +91 98765 43210</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <span class="brand-icon">🍛</span>
+            <span class="brand-name">Zaika</span>
+            <p>Authentic Indian flavours served with heart since 1995.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h4>Contact</h4>
+            <p>📍 123, Spice Lane, Old Market, Delhi</p>
+            <p>📞 +91 98765 43210</p>
+            <p>✉️ hello@zaikaindia.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">© 2026 Zaika Dhaba & Restaurant. All rights reserved.</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

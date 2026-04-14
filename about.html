@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>About Us — Zaika Dhaba & Restaurant</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+    <div class="nav-brand">
+        <span class="brand-icon">🍛</span>
+        <span class="brand-name">Zaika</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+            <a href="services.html">Services <span class="plus-icon" id="serviceToggle">＋</span></a>
+            <ul class="dropdown" id="serviceDropdown">
+                <li><a href="services.html#dine">Dine-In</a></li>
+                <li><a href="services.html#hotel">Hotel Stay</a></li>
+                <li><a href="services.html#catering">Catering</a></li>
+                <li><a href="services.html#delivery">Delivery</a></li>
+                <li><a href="services.html#events">Private Events</a></li>
+            </ul>
+        </li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400')">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+        <p class="breadcrumb"><a href="index.html">Home</a> / About Us</p>
+        <h1>About Zaika</h1>
+        <p>Our story, our values, our passion for food</p>
+    </div>
+</section>
+
+<!-- OUR STORY -->
+<section class="section">
+    <div class="container two-col reveal">
+        <div class="col-img">
+            <div class="img-frame">
+                <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600" alt="Our Story" loading="lazy"/>
+                <div class="img-badge">Est. 1995</div>
+            </div>
+        </div>
+        <div class="col-text">
+            <p class="section-tag">Our Story</p>
+            <h2 class="section-title">Born on the<br/>Roadside, <span>Raised in Hearts</span></h2>
+            <p>Zaika began in 1995 as a small dhaba on the outskirts of Delhi, founded by Ram Prasad Sharma — a man with a clay oven, a handful of spices, and an enormous passion for feeding people well.</p>
+            <p style="margin-top:1rem">What started as a 10-table roadside spot has grown into a chain of 4 restaurants, 2 hotels, and a renowned catering business. But the soul remains the same: honest ingredients, traditional recipes, and genuine warmth.</p>
+            <p style="margin-top:1rem">Every recipe served at Zaika has been tasted, tested, and perfected over decades. Some dishes have never changed — and they never will.</p>
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+    <div class="stat-item">
+        <span class="stat-num" data-target="30" data-suffix="+">30+</span>
+        <span class="stat-label">Years of Legacy</span>
+    </div>
+    <div class="stat-item">
+        <span class="stat-num" data-target="4">4+</span>
+        <span class="stat-label">Locations</span>
+    </div>
+    <div class="stat-item">
+        <span class="stat-num" data-target="80" data-suffix="+">80+</span>
+        <span class="stat-label">Team Members</span>
+    </div>
+    <div class="stat-item">
+        <span class="stat-num" data-target="50000" data-suffix="+">50K+</span>
+        <span class="stat-label">Happy Customers</span>
+    </div>
+</div>
+
+<!-- OUR VALUES -->
+<section class="section bg-cream">
+    <div class="container">
+        <p class="section-tag center">What We Believe</p>
+        <h2 class="section-title center reveal">Our Core Values</h2>
+        <div class="values-grid">
+            <div class="value-card reveal">
+                <div class="value-icon">🌿</div>
+                <h3>Fresh Ingredients</h3>
+                <p>We source vegetables, dairy, and spices fresh every morning. No frozen shortcuts — ever.</p>
+            </div>
+            <div class="value-card reveal">
+                <div class="value-icon">👨‍🍳</div>
+                <h3>Traditional Recipes</h3>
+                <p>Our recipes are family heirlooms. Passed down generation to generation, never from a textbook.</p>
+            </div>
+            <div class="value-card reveal">
+                <div class="value-icon">🤝</div>
+                <h3>Warm Hospitality</h3>
+                <p>Every guest is treated like a family member. No guest leaves unhappy — it's our promise.</p>
+            </div>
+            <div class="value-card reveal">
+                <div class="value-icon">♻️</div>
+                <h3>Sustainability</h3>
+                <p>Eco-friendly packaging, zero food waste policy, and local sourcing to support our community.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- OUR JOURNEY (TIMELINE) -->
+<section class="section">
+    <div class="container">
+        <p class="section-tag">Our Journey</p>
+        <h2 class="section-title reveal">Milestones That<br/>Made Us <span>Zaika</span></h2>
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-dot">95</div>
+                <div class="timeline-text">
+                    <h4>1995 — The First Dhaba</h4>
+                    <p>Ram Prasad Sharma opens a small dhaba on the GT Road, Delhi. 10 tables. 3 staff. Unlimited passion.</p>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-dot">02</div>
+                <div class="timeline-text">
+                    <h4>2002 — First Proper Restaurant</h4>
+                    <p>Success leads to the opening of our first sit-down restaurant with a full menu and AC seating.</p>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-dot">08</div>
+                <div class="timeline-text">
+                    <h4>2008 — Hotel Wing Added</h4>
+                    <p>We expand with a 30-room hotel next to our flagship restaurant, offering complete hospitality.</p>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-dot">14</div>
+                <div class="timeline-text">
+                    <h4>2014 — Catering Division Launched</h4>
+                    <p>Our first major wedding catering job of 1,000 guests launches our dedicated catering arm.</p>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-dot">20</div>
+                <div class="timeline-text">
+                    <h4>2020 — Going Online</h4>
+                    <p>We launch delivery partnerships and online ordering, serving thousands of customers from home.</p>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-dot">26</div>
+                <div class="timeline-text">
+                    <h4>2026 — 4 Locations & Growing</h4>
+                    <p>Now 4 outlets, 80+ team members, and counting. The taste remains the same — the heart even bigger.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TEAM -->
+<section class="section bg-cream">
+    <div class="container">
+        <p class="section-tag center">The People Behind the Food</p>
+        <h2 class="section-title center reveal">Meet Our Team</h2>
+        <div class="team-grid">
+            <div class="team-card reveal">
+                <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=400" alt="Head Chef" loading="lazy"/>
+                <h3>Chef Mohan Lal</h3>
+                <p>Executive Head Chef</p>
+            </div>
+            <div class="team-card reveal">
+                <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?w=400" alt="Manager" loading="lazy"/>
+                <h3>Sunita Sharma</h3>
+                <p>General Manager</p>
+            </div>
+            <div class="team-card reveal">
+                <img src="https://images.unsplash.com/photo-1583394293214-0d28e2f0eeea?w=400" alt="Pastry Chef" loading="lazy"/>
+                <h3>Chef Riya Khanna</h3>
+                <p>Dessert & Mithai Chef</p>
+            </div>
+            <div class="team-card reveal">
+                <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=400" alt="Event Manager" loading="lazy"/>
+                <h3>Ajay Verma</h3>
+                <p>Events Coordinator</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="cta-overlay"></div>
+    <div class="cta-content">
+        <h2>Come Be Part of Our Story</h2>
+        <p>Dine, stay, celebrate — we're here for every moment</p>
+        <div class="hero-btns">
+            <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+            <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <span class="brand-icon">🍛</span>
+            <span class="brand-name">Zaika</span>
+            <p>Authentic Indian flavours served with heart since 1995.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h4>Contact</h4>
+            <p>📍 123, Spice Lane, Old Market, Delhi</p>
+            <p>📞 +91 98765 43210</p>
+            <p>✉️ hello@zaikaindia.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">© 2026 Zaika Dhaba & Restaurant. All rights reserved.</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

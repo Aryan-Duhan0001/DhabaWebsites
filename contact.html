@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Contact Us — Zaika Dhaba & Restaurant</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+    <div class="nav-brand">
+        <span class="brand-icon">🍛</span>
+        <span class="brand-name">Zaika</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+            <a href="services.html">Services <span class="plus-icon" id="serviceToggle">＋</span></a>
+            <ul class="dropdown" id="serviceDropdown">
+                <li><a href="services.html#dine">Dine-In</a></li>
+                <li><a href="services.html#hotel">Hotel Stay</a></li>
+                <li><a href="services.html#catering">Catering</a></li>
+                <li><a href="services.html#delivery">Delivery</a></li>
+                <li><a href="services.html#events">Private Events</a></li>
+            </ul>
+        </li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400')">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you — reservations, catering, or just say hello</p>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="section">
+    <div class="container">
+        <div class="contact-grid reveal">
+
+            <!-- CONTACT INFO -->
+            <div class="contact-info">
+                <p class="section-tag">Reach Out</p>
+                <h2 class="section-title">We're Always<br/>Here for You</h2>
+                <p style="color:var(--brown-lt); margin-bottom:2rem;">Whether you want to book a table, plan an event, or ask about our hotel, our friendly team is just a call or message away.</p>
+
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <h4>Main Location</h4>
+                        <p>123, Spice Lane, Old Market, Delhi — 110001</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div class="info-text">
+                        <h4>Phone</h4>
+                        <p><a href="tel:+919876543210" style="color:var(--saffron)">+91 98765 43210</a></p>
+                        <p><a href="tel:+911123456789" style="color:var(--saffron)">+91 11 2345 6789</a> (Landline)</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div class="info-text">
+                        <h4>Email</h4>
+                        <p><a href="mailto:hello@zaikaindia.com" style="color:var(--saffron)">hello@zaikaindia.com</a></p>
+                        <p><a href="mailto:catering@zaikaindia.com" style="color:var(--saffron)">catering@zaikaindia.com</a></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">🕐</div>
+                    <div class="info-text">
+                        <h4>Opening Hours</h4>
+                        <p>Mon–Sun: 7:00 AM – 11:30 PM</p>
+                        <p>Kitchen closes at 11:00 PM</p>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div style="margin-top:1.8rem">
+                    <h4 style="font-family:'Playfair Display',serif; margin-bottom:0.8rem;">Follow Us</h4>
+                    <div style="display:flex; gap:0.8rem; flex-wrap:wrap;">
+                        <a href="#" class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.82rem;">📸 Instagram</a>
+                        <a href="#" class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.82rem; background:var(--brown); border-color:var(--brown)">👍 Facebook</a>
+                        <a href="#" class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.82rem; background:#25D366; border-color:#25D366">💬 WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form reveal">
+                <h3>Send Us a Message</h3>
+                <form id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Ramesh Gupta" required/>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required/>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210"/>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option value="">— Select —</option>
+                                <option>Table Reservation</option>
+                                <option>Catering Enquiry</option>
+                                <option>Hotel Booking</option>
+                                <option>Event Planning</option>
+                                <option>Feedback</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Preferred Date (if applicable)</label>
+                        <input type="date" id="date" name="date"/>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <input type="number" id="guests" name="guests" placeholder="e.g. 4" min="1"/>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" placeholder="Tell us how we can help you..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width:100%; padding:0.9rem; font-size:1rem;">
+                        Send Message ✉️
+                    </button>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- MAP PLACEHOLDER -->
+        <div class="map-frame reveal" style="margin-top:3rem">
+            <div style="text-align:center">
+                <p style="font-size:2rem; margin-bottom:0.5rem">📍</p>
+                <p>123, Spice Lane, Old Market, Delhi — 110001</p>
+                <p style="font-size:0.8rem; margin-top:0.4rem; color:var(--gray)">Embed Google Maps iframe here for live map</p>
+                <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:1rem">Open in Google Maps</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- BRANCHES -->
+<section class="section bg-cream">
+    <div class="container">
+        <p class="section-tag center">Find Us</p>
+        <h2 class="section-title center reveal">Our Locations</h2>
+        <div class="services-grid">
+            <div class="service-card reveal" style="cursor:default">
+                <div class="service-icon">🏪</div>
+                <h3>Delhi (Main)</h3>
+                <p>123, Spice Lane, Old Market</p>
+                <p style="margin-top:0.5rem; font-size:0.82rem; font-weight:700; color:var(--saffron)">+91 98765 43210</p>
+            </div>
+            <div class="service-card reveal" style="cursor:default">
+                <div class="service-icon">🏪</div>
+                <h3>Jaipur</h3>
+                <p>45, Pink City Road, Near Hawa Mahal</p>
+                <p style="margin-top:0.5rem; font-size:0.82rem; font-weight:700; color:var(--saffron)">+91 94100 22233</p>
+            </div>
+            <div class="service-card reveal" style="cursor:default">
+                <div class="service-icon">🏪</div>
+                <h3>Agra</h3>
+                <p>88, Taj Road, Near Tourist Centre</p>
+                <p style="margin-top:0.5rem; font-size:0.82rem; font-weight:700; color:var(--saffron)">+91 95600 11122</p>
+            </div>
+            <div class="service-card reveal" style="cursor:default">
+                <div class="service-icon">🏪</div>
+                <h3>Lucknow</h3>
+                <p>12, Hazratganj Market, Lucknow</p>
+                <p style="margin-top:0.5rem; font-size:0.82rem; font-weight:700; color:var(--saffron)">+91 97700 44455</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <span class="brand-icon">🍛</span>
+            <span class="brand-name">Zaika</span>
+            <p>Authentic Indian flavours served with heart since 1995.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h4>Contact</h4>
+            <p>📍 123, Spice Lane, Old Market, Delhi</p>
+            <p>📞 +91 98765 43210</p>
+            <p>✉️ hello@zaikaindia.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">© 2026 Zaika Dhaba & Restaurant. All rights reserved.</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

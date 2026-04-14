@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Zaika Dhaba & Restaurant</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+    <div class="nav-brand">
+        <span class="brand-icon">🍛</span>
+        <span class="brand-name">Zaika</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li class="has-dropdown">
+            <a href="services.html">Services <span class="plus-icon" id="serviceToggle">＋</span></a>
+            <ul class="dropdown" id="serviceDropdown">
+                <li><a href="services.html#dine">Dine-In</a></li>
+                <li><a href="services.html#catering">Catering</a></li>
+                <li><a href="services.html#delivery">Delivery</a></li>
+                <li><a href="services.html#events">Private Events</a></li>
+            </ul>
+        </li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <p class="hero-sub">Authentic Flavours Since 1995</p>
+        <h1 class="hero-title">A Taste of<br/><span>True India</span></h1>
+        <p class="hero-desc">From roadside dhaba warmth to fine dining finesse — every bite tells a story.</p>
+        <div class="hero-btns">
+            <a href="menu.html" class="btn btn-primary">View Menu</a>
+            <a href="contact.html" class="btn btn-outline">Book a Table</a>
+        </div>
+    </div>
+    <div class="hero-scroll">↓ Scroll</div>
+</section>
+
+<!-- ===== WELCOME STRIP ===== -->
+<section class="welcome-strip">
+    <div class="strip-item"><span>🌶️</span> Authentic Spices</div>
+    <div class="strip-item"><span>🍲</span> Home Recipes</div>
+    <div class="strip-item"><span>🏨</span> Hotel Stay</div>
+    <div class="strip-item"><span>🎉</span> Event Catering</div>
+</section>
+
+<!-- ===== ABOUT TEASER ===== -->
+<section class="section about-teaser">
+    <div class="container two-col">
+        <div class="col-img">
+            <div class="img-frame">
+                <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600" alt="Chef cooking" loading="lazy"/>
+                <div class="img-badge">30+ Years</div>
+            </div>
+        </div>
+        <div class="col-text">
+            <p class="section-tag">Our Story</p>
+            <h2 class="section-title">Where Every Meal<br/>Feels Like Home</h2>
+            <p>Started as a humble roadside dhaba in 1995, Zaika has grown into a beloved chain of dhabas, hotels, and restaurants across the region. Our recipes are passed down generations — cooked with love, served with pride.</p>
+            <a href="about.html" class="btn btn-primary" style="margin-top:1.5rem">Learn More</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FEATURED DISHES ===== -->
+<section class="section dishes-section">
+    <div class="container">
+        <p class="section-tag center">From Our Kitchen</p>
+        <h2 class="section-title center">Must-Try Dishes</h2>
+        <div class="dishes-grid">
+            <div class="dish-card">
+                <div class="dish-img"><img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=400" alt="Dal Makhani"/></div>
+                <div class="dish-info">
+                    <h3>Dal Makhani</h3>
+                    <p>Slow-cooked black lentils in rich tomato-butter gravy</p>
+                    <span class="dish-price">₹180</span>
+                </div>
+            </div>
+            <div class="dish-card">
+                <div class="dish-img"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400" alt="Butter Chicken"/></div>
+                <div class="dish-info">
+                    <h3>Butter Chicken</h3>
+                    <p>Tender chicken in silky tomato-cream sauce</p>
+                    <span class="dish-price">₹260</span>
+                </div>
+            </div>
+            <div class="dish-card">
+                <div class="dish-img"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400" alt="Biryani"/></div>
+                <div class="dish-info">
+                    <h3>Dum Biryani</h3>
+                    <p>Aromatic basmati with whole spices, sealed & slow-cooked</p>
+                    <span class="dish-price">₹320</span>
+                </div>
+            </div>
+            <div class="dish-card">
+                <div class="dish-img"><img src="https://images.unsplash.com/photo-1606471191009-63994c53433b?w=400" alt="Tandoori"/></div>
+                <div class="dish-info">
+                    <h3>Tandoori Platter</h3>
+                    <p>Mixed grill from the clay oven with mint chutney</p>
+                    <span class="dish-price">₹420</span>
+                </div>
+            </div>
+        </div>
+        <div class="center" style="margin-top:2.5rem">
+            <a href="menu.html" class="btn btn-primary">Full Menu →</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SERVICES PREVIEW ===== -->
+<section class="section services-preview">
+    <div class="container">
+        <p class="section-tag center">What We Offer</p>
+        <h2 class="section-title center">Our Services</h2>
+        <div class="services-grid">
+            <a href="services.html#dine" class="service-card">
+                <div class="service-icon">🍽️</div>
+                <h3>Dine-In</h3>
+                <p>Cosy ambience for family meals, dates & celebrations</p>
+            </a>
+            <a href="services.html#hotel" class="service-card">
+                <div class="service-icon">🏨</div>
+                <h3>Hotel Stay</h3>
+                <p>Comfortable rooms with complimentary breakfast</p>
+            </a>
+            <a href="services.html#catering" class="service-card">
+                <div class="service-icon">🎊</div>
+                <h3>Catering</h3>
+                <p>Weddings, corporate events, and private parties</p>
+            </a>
+            <a href="services.html#delivery" class="service-card">
+                <div class="service-icon">🛵</div>
+                <h3>Fast Delivery</h3>
+                <p>Hot meals at your doorstep within 45 minutes</p>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section testimonials">
+    <div class="container">
+        <p class="section-tag center">Happy Guests</p>
+        <h2 class="section-title center">What People Say</h2>
+        <div class="testi-grid">
+            <div class="testi-card">
+                <div class="stars">★★★★★</div>
+                <p>"The dal makhani here is absolutely divine. Reminds me of my grandmother's cooking. Best dhaba in the city!"</p>
+                <div class="testi-author">— Priya Sharma, Delhi</div>
+            </div>
+            <div class="testi-card">
+                <div class="stars">★★★★★</div>
+                <p>"We hosted our daughter's wedding reception at Zaika. The catering team was professional and the food was outstanding!"</p>
+                <div class="testi-author">— Ramesh Gupta, Jaipur</div>
+            </div>
+            <div class="testi-card">
+                <div class="stars">★★★★★</div>
+                <p>"Stayed at the hotel for 3 nights. Rooms are clean, staff is welcoming, and the breakfast thali is amazing value."</p>
+                <div class="testi-author">— Ankit Verma, Mumbai</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section">
+    <div class="cta-overlay"></div>
+    <div class="cta-content">
+        <h2>Ready to Experience Zaika?</h2>
+        <p>Reserve your table today or call us for catering enquiries</p>
+        <div class="hero-btns">
+            <a href="contact.html" class="btn btn-primary">Book a Table</a>
+            <a href="tel:+919876543210" class="btn btn-outline">📞 Call Now</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <span class="brand-icon">🍛</span>
+            <span class="brand-name">Zaika</span>
+            <p>Authentic Indian flavours served with heart since 1995.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h4>Contact</h4>
+            <p>📍 123, Spice Lane, Old Market, Delhi</p>
+            <p>📞 +91 98765 43210</p>
+            <p>✉️ hello@zaikaindia.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">© 2026 Zaika Dhaba & Restaurant. All rights reserved.</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
